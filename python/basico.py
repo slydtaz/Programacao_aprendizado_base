@@ -38,6 +38,7 @@ print(exemplo_dicionario["tem carro?"])
 
 # Tuplas usam () e são bem semelhantes as listas so que melhores pra pequenas quantidades de valores
 # acessar os valores é semelhante as listas so que um pouco melhor
+# Tuplas são imutaveis portanto não é possivel mudar o seu valor depois de atribui-lo
 
 exemplo_tupla = ("valor1",2,3,True,False)
 
